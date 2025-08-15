@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div id="playlist-section">
+    <div style="display: flex; justify-content: space-between; align-items: center;">
+      <input type="text" id="search" placeholder="Search songs..." />
+    </div>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+    <button id="toggle-favorites">Show Favorites</button>
+    <ul id="playlist">
+    <!-- Songs will be added dynamically -->
+    </ul>
+  </div>
+ 
+
+  <!-- Right Main Player -->
+  <div class="player">
+    <img id="song-img" src="" alt="Song Image" class="song-image">
+    <h2 id="title">Song Title</h2>
+    <audio id="audio" src="music/song1.mp3"></audio>
+
+    <div class="controls">
+      <button id="prev">⏮️</button>
+      <button id="play">▶️</button>
+      <button id="next">⏭️</button>
+    </div>
+
+    <div class="progress-container">
+      <div id="progress"></div>
+    </div>
+
+    <div id="time-display">00:00 / 00:00</div>
+
+    <!-- Lyrics Panel -->
+    <div id="lyrics-container">
+      <h3>Lyrics</h3>
+      <pre id="lyrics">Fetching lyrics...</pre>
+    </div>
+
+    <!-- Volume -->
+    Volume<input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
